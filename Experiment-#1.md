@@ -15,8 +15,8 @@ When sending the `0xFE` byte to a Minecraft server, we expect a response contain
 
 ## V1 (Versions Below 1.7)
 
-For Minecraft server versions below 1.7, the server response data should be split based on the **windows **at the start and end of the response.
+For Minecraft server versions below 1.7, the server response data should be split based on the **windows** at the start and end of the response.
 
 ## V2 (Versions 1.7 and Above)
 
-For Minecraft server versions 1.7 and above, the server response data should be split by **NUL **(null) bytes.
+For Minecraft server versions 1.7 and above, the server response data should be split by **NUL** (null) bytes.
